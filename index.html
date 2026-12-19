@@ -1,0 +1,1646 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#060708">
+<title>RIONEX — 골프 샤프트</title>
+<meta name="description" content="RIONEX — 정밀함이 거리를 만든다. 프리미엄 드라이버 샤프트 SPECTER-X, 고효율 샤프트 MAGNUS. 전국 93개 공식 대리점.">
+<link rel="canonical" href="https://rionex.kr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RIONEX">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="RIONEX — 골프 샤프트">
+<meta property="og:description" content="RIONEX — 정밀함이 거리를 만든다. 프리미엄 드라이버 샤프트 SPECTER-X, 고효율 샤프트 MAGNUS. 전국 93개 공식 대리점.">
+<meta property="og:url" content="https://rionex.kr/">
+<meta property="og:image" content="https://rionex.kr/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400&display=swap">
+<link rel="preload" as="image" href="hero.jpg">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ==========================================================================
+   LOOK / 이 페이지가 세상에 있는 모습
+   후보 1. 야간 연습장 타석 — 짙은 페어웨이 그린 바닥, 흰 레인지볼, 형광 조명.
+   후보 2. 투어 백의 가죽 태그 — 무두질한 태닝 가죽, 놋쇠 자수.
+   후보 3. 카본 샤프트 계측실 — 흑요석 빛의 카본 위블랙 바닥, 금빛 계측 눈금,
+          번개처럼 얇은 라임 한 줄.
+   선택: 후보 3. RIONEX는 '0.1°까지 다듬는 샤프트 공학'을 파는 회사다.
+   바닥은 흑요석(#060708) 그대로 두고, 숫자와 라틴 표기는 좁고 각진
+   Barlow Condensed로 계측기 각인처럼 새긴다. 전기 라임(#d7ff3e)은
+   눈금·숫자·버튼에만 얹고, 화면의 나머지는 헤어라인(1px)과 여백으로 붙인다.
+   ========================================================================== */
+
+:root{
+  --bg:#060708;
+  --bg-2:#0a0c0e;
+  --ink:#f3f5ef;
+  --muted:#969ca1;
+  --dim:#7f858a;
+  --line:rgba(243,245,239,.14);
+  --line-strong:rgba(243,245,239,.3);
+  --volt:#d7ff3e;
+  --black:#060708;
+  --font-d:'Barlow Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif;
+  --font-b:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
+  --pad:clamp(20px,5vw,56px);
+  --head-h:62px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{
+  background:var(--bg);
+  color-scheme:dark;
+  scroll-behavior:smooth;
+  -webkit-text-size-adjust:100%;
+  overflow-x:clip;
+}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--font-b);
+  font-size:16px;
+  line-height:1.6;
+  letter-spacing:-.01em;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+  overflow-x:clip;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,figure,blockquote,dl,dd{margin:0}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+::selection{background:var(--volt);color:var(--black)}
+:focus-visible{outline:2px solid var(--volt);outline-offset:3px}
+
+.wrap{width:100%;max-width:1280px;margin-inline:auto;padding-inline:var(--pad)}
+
+/* ---------- header ---------- */
+.site-head{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  padding-top:env(safe-area-inset-top);
+  border-bottom:1px solid transparent;
+  transition:background .35s ease,border-color .35s ease,-webkit-backdrop-filter .35s ease,backdrop-filter .35s ease;
+}
+.site-head.scrolled{
+  background:rgba(6,7,8,.82);
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+  border-bottom-color:var(--line);
+}
+.head-in{height:var(--head-h);display:flex;align-items:center;gap:18px}
+.logo{
+  font-family:var(--font-d);font-weight:800;font-size:1.7rem;letter-spacing:.09em;line-height:1;
+  display:inline-flex;align-items:baseline;flex:none;padding-block:10px;
+}
+.logo i{font-style:normal;color:var(--volt);margin-left:-.04em}
+.nav{
+  display:flex;gap:clamp(12px,2.4vw,30px);margin-left:auto;
+  min-width:0;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+}
+.nav::-webkit-scrollbar{display:none}
+.nav a{
+  position:relative;font-size:.86rem;font-weight:600;letter-spacing:-.01em;
+  color:rgba(243,245,239,.8);white-space:nowrap;padding:12px 1px;transition:color .2s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--ink)}
+.nav a::after{
+  content:"";position:absolute;left:1px;right:1px;bottom:7px;height:1px;background:var(--volt);
+  transform:scaleX(0);transform-origin:left;transition:transform .28s var(--ease);
+}
+.nav a:hover::after,.nav a:focus-visible::after{transform:scaleX(1)}
+.head-cta{display:none}
+@media (max-width:359px){
+  .head-in{gap:10px}
+  .logo{font-size:1.45rem}
+  .nav{gap:8px}
+  .nav a{font-size:.8rem}
+}
+@media (min-width:900px){
+  .head-cta{
+    display:inline-flex;align-items:center;gap:7px;margin-left:8px;flex:none;
+    min-height:44px;padding:0 16px;border:1px solid var(--line-strong);border-radius:2px;
+    font-size:.82rem;font-weight:700;letter-spacing:0;white-space:nowrap;
+    transition:border-color .2s,color .2s,background .2s;
+  }
+  .head-cta:hover{border-color:var(--volt);color:var(--volt)}
+  .head-cta span{font-family:var(--font-d);font-size:.95rem;line-height:1}
+}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:50px;padding:0 24px;border:1px solid transparent;border-radius:2px;
+  font-size:.96rem;font-weight:700;letter-spacing:-.01em;line-height:1;
+  transition:transform .15s ease,background .2s ease,color .2s ease,border-color .2s ease;
+}
+.btn:active{transform:scale(.97)}
+.btn .arr{font-family:var(--font-d);font-size:1.2em;line-height:1;font-weight:600}
+.btn-volt{background:var(--volt);color:var(--black)}
+.btn-volt:hover{background:#e6ff7c}
+.btn-ghost{border-color:rgba(243,245,239,.42);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--volt);color:var(--volt)}
+.btn-dark{background:var(--black);color:var(--volt);min-height:56px;padding:0 30px;font-size:1rem}
+.btn-dark:hover{background:#171a1d}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;display:flex;align-items:flex-end;isolation:isolate;overflow:hidden;
+  min-height:100vh;min-height:100svh;background:#000;
+}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:56% center;z-index:-2}
+.hero-shade{
+  position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,rgba(6,7,8,.74) 0%,rgba(6,7,8,.18) 24%,rgba(6,7,8,0) 44%,rgba(6,7,8,.62) 68%,var(--bg) 100%);
+}
+.hero-in{
+  position:relative;width:100%;
+  padding-top:calc(var(--head-h) + env(safe-area-inset-top) + 32px);
+  padding-bottom:clamp(40px,8vh,88px);
+}
+.hero-title{display:flex;flex-direction:column;gap:clamp(8px,1.5vw,20px)}
+.hero-name{
+  font-family:var(--font-d);font-weight:800;
+  font-size:clamp(5.6rem,25vw,16.5rem);
+  line-height:.8;letter-spacing:.015em;margin-left:-.03em;
+}
+.hero-copy{
+  font-size:clamp(1.6rem,4.8vw,3.5rem);font-weight:800;line-height:1.16;letter-spacing:-.035em;
+}
+.hero-copy .dot,.ceo-quote .dot{color:var(--volt)}
+.hero-sub{
+  margin-top:clamp(14px,2vw,22px);max-width:34em;
+  color:#c8cdc8;font-size:clamp(.95rem,1.45vw,1.08rem);line-height:1.68;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(22px,3vw,34px)}
+.hero-scroll{display:none}
+@media (min-width:900px){
+  .hero-scroll{
+    position:absolute;right:var(--pad);bottom:clamp(40px,8vh,88px);
+    display:flex;align-items:center;gap:14px;
+    font-family:var(--font-d);font-weight:600;font-size:.78rem;letter-spacing:.28em;color:var(--muted);
+  }
+  .hero-scroll::before{
+    content:"";width:1px;height:48px;
+    background:linear-gradient(180deg,transparent 0%,var(--volt) 100%);
+    animation:drip 2.2s ease-in-out infinite;transform-origin:top;
+  }
+  .hero-scroll:hover{color:var(--volt)}
+}
+@keyframes drip{
+  0%{transform:scaleY(.2);opacity:.4}
+  55%{transform:scaleY(1);opacity:1}
+  100%{transform:scaleY(1);opacity:0}
+}
+
+/* ---------- stats strip ---------- */
+.stats{border-block:1px solid var(--line);background:var(--bg)}
+.stats-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.stat{padding:22px 0 24px;display:flex;flex-direction:column;gap:5px;border-top:1px solid var(--line)}
+.stat:nth-child(-n+2){border-top:0}
+.stat:nth-child(even){padding-left:18px;border-left:1px solid var(--line)}
+.stat-num{
+  font-family:var(--font-d);font-weight:700;font-size:clamp(2.9rem,7vw,4.9rem);
+  line-height:.88;letter-spacing:.01em;color:var(--ink);
+}
+.stat-num small{font-size:.52em;color:var(--volt);margin-left:.04em;font-weight:600}
+.stat-label{font-size:.86rem;color:var(--muted);letter-spacing:-.01em;line-height:1.45}
+.stat-label em{font-style:normal;font-family:var(--font-d);letter-spacing:.08em;font-size:.92em;color:#c2c7c2}
+@media (min-width:820px){
+  .stats-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .stat{border-top:0;border-left:1px solid var(--line);padding:clamp(28px,3.4vw,40px) 0 clamp(28px,3.4vw,40px) clamp(20px,2.6vw,38px)}
+  .stat:nth-child(even){padding-left:clamp(20px,2.6vw,38px);border-left:1px solid var(--line)}
+  .stat:first-child{border-left:0;padding-left:0}
+}
+
+/* ---------- section frame ---------- */
+.sec{padding-block:clamp(72px,11vw,140px);position:relative}
+.sec-head{
+  display:grid;grid-template-columns:auto 1fr;column-gap:14px;row-gap:10px;align-items:baseline;
+  margin-bottom:clamp(34px,5.6vw,64px);
+}
+.sec-num{
+  font-family:var(--font-d);font-weight:700;font-size:clamp(1.02rem,2vw,1.28rem);
+  color:var(--volt);letter-spacing:.08em;line-height:1;
+}
+.sec-head h2{font-size:clamp(2.05rem,5.4vw,3.7rem);font-weight:800;letter-spacing:-.035em;line-height:1.08}
+.sec-head p{
+  grid-column:1/-1;color:var(--muted);max-width:44em;
+  font-size:clamp(.95rem,1.4vw,1.05rem);line-height:1.68;
+}
+@media (min-width:960px){
+  .sec-head{grid-template-columns:auto auto 1fr;column-gap:24px}
+  .sec-head p{grid-column:3;justify-self:end;text-align:right;max-width:26em;font-size:.95rem;padding-bottom:.35em}
+}
+.note{margin-top:14px;font-size:.78rem;line-height:1.55;color:var(--dim);letter-spacing:-.005em}
+.note::before{content:"※ ";color:var(--muted)}
+
+/* ---------- products ---------- */
+.products{background:var(--bg)}
+.prod-layout{display:grid;gap:clamp(26px,4vw,0)}
+.prod-visual{
+  position:relative;overflow:hidden;border:1px solid var(--line);border-radius:2px;background:#000;
+}
+.prod-visual img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 42%}
+.prod-visual figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:40px 18px 15px;
+  display:flex;justify-content:space-between;align-items:flex-end;gap:6px 12px;
+  font-family:var(--font-d);font-weight:600;font-size:clamp(.72rem,2.5vw,.86rem);letter-spacing:.12em;line-height:1.35;color:#d8dcd6;
+  background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.78) 100%);
+}
+.prod-visual figcaption span{min-width:0}
+.prod-visual figcaption b{color:var(--volt);font-weight:600;white-space:nowrap;flex:none}
+@media (min-width:980px){
+  .prod-layout{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,5.5vw,84px);align-items:start}
+  .prod-visual{position:sticky;top:calc(var(--head-h) + env(safe-area-inset-top) + 26px)}
+}
+.prod-list{display:flex;flex-direction:column;min-width:0}
+.prod{border-top:1px solid var(--line);padding:clamp(24px,3.2vw,34px) 0 clamp(26px,3.4vw,36px)}
+.prod:last-child{border-bottom:1px solid var(--line)}
+.prod-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.prod-tier{
+  font-family:var(--font-d);font-weight:700;font-size:.78rem;letter-spacing:.2em;line-height:1.15;
+  color:var(--black);background:var(--volt);padding:4px 8px 3px;border-radius:2px;padding-right:6px;
+}
+.prod-name{font-family:var(--font-d);font-weight:700;font-size:clamp(2rem,3.6vw,2.7rem);letter-spacing:.02em;line-height:1}
+.prod-line{margin-top:11px;font-size:clamp(1rem,1.5vw,1.14rem);font-weight:600;color:#e2e6df;letter-spacing:-.02em;line-height:1.5}
+.spec{margin-top:20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.spec div{padding:12px 0 0 12px;border-left:1px solid var(--line);min-width:0}
+.spec div:first-child{border-left:0;padding-left:0}
+.spec dt{font-size:.72rem;color:var(--muted);letter-spacing:.02em;line-height:1.3}
+.spec dd{margin-top:3px;font-family:var(--font-d);font-weight:600;font-size:clamp(1.12rem,2vw,1.42rem);letter-spacing:.03em;line-height:1.15;white-space:nowrap}
+@media (max-width:380px){.spec dd{font-size:1rem}}
+.spec dd em{font-style:normal;font-family:var(--font-b);font-weight:600;font-size:.62em;letter-spacing:-.01em;color:var(--muted);margin-left:.15em}
+
+/* comparison table */
+.compare{margin-top:clamp(44px,6vw,76px)}
+.compare-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:14px;flex-wrap:wrap}
+.compare-title{font-size:clamp(1.16rem,2vw,1.4rem);font-weight:700;letter-spacing:-.02em}
+.compare-hint{font-size:.78rem;color:var(--muted);letter-spacing:-.005em}
+.compare-hint .only-m{display:inline}
+.compare-hint .only-d{display:none}
+@media (min-width:1000px){
+  .compare-hint .only-m{display:none}
+  .compare-hint .only-d{display:inline}
+}
+.table-wrap{
+  overflow-x:auto;min-width:0;-webkit-overflow-scrolling:touch;
+  border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line);
+  scrollbar-width:thin;scrollbar-color:var(--line-strong) transparent;
+}
+.table-wrap::-webkit-scrollbar{height:6px}
+.table-wrap::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:3px}
+.spec-table{width:100%;min-width:860px;border-collapse:collapse;text-align:left}
+.spec-table th{
+  padding:14px 16px;font-size:.76rem;font-weight:600;color:var(--muted);letter-spacing:.02em;
+  white-space:nowrap;border-bottom:1px solid var(--line);
+}
+.spec-table td{
+  padding:20px 16px;border-bottom:1px solid var(--line);font-size:.95rem;white-space:nowrap;
+  vertical-align:middle;font-weight:500;
+}
+.spec-table tbody tr:last-child td{border-bottom:0}
+.spec-table th:first-child,.spec-table td:first-child{padding-left:0}
+.spec-table th:last-child,.spec-table td:last-child{padding-right:0}
+.spec-table td.model{font-family:var(--font-d);font-weight:700;font-size:1.42rem;letter-spacing:.04em}
+.spec-table td.num{font-family:var(--font-d);font-weight:600;font-size:1.3rem;letter-spacing:.03em}
+.spec-table td.model .color-tag{display:inline-block;margin-left:8px;padding:3px 6px 2px;border:1px solid rgba(215,255,62,.5);border-radius:2px;font-family:var(--font-d);font-weight:600;font-size:.6rem;letter-spacing:.14em;line-height:1;color:var(--volt);vertical-align:.28em;white-space:nowrap}
+.spec-table td .tier{
+  font-family:var(--font-d);font-weight:600;font-size:1.02rem;letter-spacing:.16em;color:var(--volt);
+}
+.spec-table tbody tr{transition:background .2s}
+.spec-table tbody tr:hover{background:rgba(215,255,62,.045)}
+@media (max-width:999px){
+  .spec-table th,.spec-table td{padding-left:12px;padding-right:12px}
+  .spec-table th:first-child,.spec-table td.model{
+    position:sticky;left:0;z-index:1;background:var(--bg);padding-left:0;padding-right:14px;
+    box-shadow:1px 0 0 var(--line);
+  }
+  .spec-table td.model{font-size:1.2rem}
+}
+
+/* ---------- CEO greeting ---------- */
+.greeting{background:var(--bg-2);border-block:1px solid var(--line)}
+.ceo-grid{display:grid;gap:clamp(30px,5vw,56px)}
+@media (min-width:980px){
+  .ceo-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(40px,5vw,84px);align-items:start}
+}
+.ceo-quote{position:relative;padding-top:clamp(26px,4vw,44px);min-width:0}
+.ceo-quote::before{
+  content:"\201C";position:absolute;left:-.08em;top:-.1em;z-index:0;
+  font-family:'Bodoni Moda',Georgia,'Times New Roman',serif;font-weight:400;
+  font-size:clamp(7.5rem,16vw,12.5rem);line-height:1;color:var(--volt);pointer-events:none;
+}
+.ceo-quote p{position:relative;z-index:1;font-size:clamp(1.85rem,3.8vw,3.3rem);font-weight:800;letter-spacing:-.04em;line-height:1.16}
+.ceo-body{
+  display:flex;flex-direction:column;gap:1.15em;max-width:35em;
+  border-left:1px solid var(--line);padding-left:clamp(18px,3vw,40px);
+}
+.ceo-body p{color:#c6cbc6;font-size:clamp(.97rem,1.4vw,1.07rem);line-height:1.85;letter-spacing:-.012em}
+.ceo-body p.lead{color:var(--ink);font-weight:600;font-size:clamp(1.06rem,1.9vw,1.28rem);line-height:1.62;letter-spacing:-.025em}
+.ceo-sign{
+  margin-top:clamp(8px,1.4vw,18px);display:flex;align-items:center;gap:12px;
+  font-weight:700;font-size:.98rem;letter-spacing:.02em;color:var(--ink);
+}
+.ceo-sign::before{content:"";width:30px;height:1px;background:var(--volt);flex:none}
+.ceo-sign span{font-family:var(--font-d);font-weight:600;font-size:1.1rem;letter-spacing:.14em;color:var(--muted);margin-left:2px}
+
+/* ---------- dealers ---------- */
+.dealers{background:var(--bg-2);border-block:1px solid var(--line)}
+.dealer-bar{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;margin-bottom:clamp(14px,2vw,22px)}
+.filters{display:none;flex-wrap:wrap;gap:8px;min-width:0}
+.js .filters{display:flex}
+.filter{
+  display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 16px;
+  border:1px solid var(--line-strong);border-radius:2px;
+  font-size:.88rem;font-weight:600;letter-spacing:-.01em;color:#cfd4ce;white-space:nowrap;
+  transition:background .2s,color .2s,border-color .2s,transform .12s;
+}
+.filter:active{transform:scale(.96)}
+.filter:hover{border-color:var(--volt);color:var(--volt)}
+.filter small{font-family:var(--font-d);font-size:.9rem;font-weight:600;letter-spacing:.05em;opacity:.62}
+.filter[aria-pressed="true"]{background:var(--volt);color:var(--black);border-color:var(--volt)}
+.filter[aria-pressed="true"] small{opacity:.72}
+.dealer-count{font-size:.86rem;color:var(--muted);white-space:nowrap;letter-spacing:-.005em}
+.dealer-count b{font-family:var(--font-d);font-weight:700;font-size:1.22rem;letter-spacing:.03em;color:var(--volt);margin:0 3px;vertical-align:-.04em}
+.dealer-grid{display:grid;grid-template-columns:minmax(0,1fr)}
+@media (min-width:620px){.dealer-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(22px,3vw,44px)}}
+@media (min-width:1040px){.dealer-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.dealer{display:flex;align-items:flex-start;gap:12px;min-height:88px;padding:19px 0 21px;border-top:1px solid var(--line);min-width:0}
+.dealer[hidden]{display:none}
+.dealer-no{
+  flex:none;min-width:1.85em;padding-top:3px;
+  font-family:var(--font-d);font-weight:600;font-size:.9rem;letter-spacing:.08em;color:var(--dim);line-height:1.2;
+}
+.dealer-name{
+  display:flex;align-items:center;flex-wrap:wrap;gap:4px 7px;
+  font-size:clamp(.98rem,1.5vw,1.06rem);font-weight:700;letter-spacing:-.02em;line-height:1.42;
+}
+.dealer-tag{
+  font-size:.66rem;font-weight:700;letter-spacing:.02em;line-height:1.55;color:var(--black);
+  background:var(--volt);padding:1px 6px 0;border-radius:2px;white-space:nowrap;
+}
+.dealer-meta{margin-top:5px;display:flex;align-items:center;gap:7px;font-size:.82rem;color:var(--muted);letter-spacing:-.005em}
+.dealer-meta::before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:var(--volt);opacity:.9}
+.dealers .note{margin-top:22px}
+
+/* ---------- distributor ---------- */
+.dist{background:var(--volt);color:var(--black);padding-block:clamp(64px,9vw,118px)}
+.dist .sec-head{margin-bottom:clamp(18px,3.4vw,36px)}
+.dist .sec-num{color:rgba(6,7,8,.58)}
+.dist .sec-head h2{color:var(--black)}
+.dist .sec-head p{color:rgba(6,7,8,.76);font-weight:500}
+.dist-url{
+  display:inline-flex;align-items:flex-start;gap:.06em;max-width:100%;
+  font-family:var(--font-d);font-weight:700;
+  font-size:clamp(2.4rem,13.2vw,11rem);
+  line-height:.9;letter-spacing:-.005em;color:var(--black);
+  border-bottom:clamp(3px,.5vw,6px) solid var(--black);
+  padding-bottom:.2em;transition:opacity .2s ease;
+}
+.dist-url:hover{opacity:.68}
+.dist-url .arr{font-size:.52em;line-height:1;font-weight:600;margin-left:.06em;transform:translateY(.06em)}
+.dist-foot{display:flex;flex-direction:column;align-items:flex-start;gap:clamp(18px,3vw,28px);margin-top:clamp(24px,4vw,46px)}
+.dist-foot p{font-size:clamp(1rem,1.55vw,1.16rem);font-weight:600;letter-spacing:-.02em;line-height:1.62;color:rgba(6,7,8,.84);max-width:30em}
+.dist-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.dist-ig{
+  display:inline-flex;align-items:center;gap:8px;min-height:56px;padding:0 20px;
+  border:1.5px solid var(--black);border-radius:2px;
+  font-weight:700;font-size:1rem;letter-spacing:-.01em;color:var(--black);
+  transition:background .2s ease,color .2s ease;
+}
+.dist-ig b{font-family:var(--font-d);font-weight:700;font-size:1.22rem;letter-spacing:.04em}
+.dist-ig .arr{font-family:var(--font-d);font-weight:600;font-size:1.15rem;line-height:1}
+.dist-ig:hover{background:var(--black);color:var(--volt)}
+@media (min-width:900px){
+  .dist-foot{flex-direction:row;align-items:flex-end;justify-content:space-between}
+  .dist-foot p{font-size:1.12rem;padding-bottom:6px}
+}
+
+/* ---------- footer ---------- */
+.site-foot{
+  background:var(--bg);
+  padding:clamp(44px,6vw,72px) 0 calc(clamp(26px,4vw,38px) + env(safe-area-inset-bottom));
+}
+.foot-brand{
+  font-family:var(--font-d);font-weight:800;font-size:clamp(3.3rem,15vw,10.5rem);line-height:.8;letter-spacing:.02em;
+  color:transparent;-webkit-text-stroke:1px rgba(243,245,239,.34);
+  user-select:none;padding-left:.02em;margin-left:-.02em;
+  overflow:hidden;white-space:nowrap;
+}
+.foot-row{
+  margin-top:clamp(26px,4vw,44px);padding-top:22px;border-top:1px solid var(--line);
+  display:flex;flex-direction:column;gap:16px;
+}
+.foot-tag{font-size:.95rem;font-weight:600;letter-spacing:-.015em;color:#cfd4ce}
+.foot-nav{display:flex;flex-wrap:wrap;gap:2px 20px}
+.foot-nav a{font-size:.85rem;font-weight:500;color:var(--muted);padding:11px 0;transition:color .2s}
+.foot-nav a:hover,.foot-nav a:focus-visible{color:var(--volt)}
+.foot-ig{
+  display:inline-flex;align-items:center;align-self:flex-start;gap:6px;
+  min-height:44px;padding:0 2px;font-size:.9rem;font-weight:600;color:#cfd4ce;
+  transition:color .2s;
+}
+.foot-ig b{font-family:var(--font-d);font-weight:600;font-size:1.18rem;letter-spacing:.05em;color:var(--volt)}
+.foot-ig .arr{font-family:var(--font-d);font-size:1.05rem;line-height:1}
+.foot-ig:hover,.foot-ig:hover b{color:var(--volt)}
+.foot-copy{font-family:var(--font-d);font-size:.82rem;letter-spacing:.08em;color:var(--dim)}
+@media (min-width:900px){
+  .foot-row{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px}
+  .foot-nav{order:2}
+  .foot-ig{order:3}
+  .foot-copy{order:4;flex-basis:100%;padding-top:2px}
+}
+
+
+/* ---------- product cards ---------- */
+.prod-grid{display:grid;gap:clamp(16px,2.4vw,26px)}
+@media (min-width:900px){.prod-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.prod-card{display:flex;flex-direction:column;min-width:0;background:#000;border:1px solid var(--line);border-radius:2px;overflow:hidden}
+.prod-card-media{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.prod-card-media img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .9s var(--ease)}
+.prod-card:hover .prod-card-media img{transform:scale(1.035)}
+.prod-card-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:46px 18px 14px;
+  display:flex;justify-content:space-between;align-items:flex-end;gap:8px 14px;
+  font-family:var(--font-d);font-weight:600;font-size:clamp(.76rem,2.2vw,.9rem);letter-spacing:.13em;line-height:1.3;color:#d8dcd6;
+  background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.82) 100%);
+}
+.prod-card-media figcaption b{color:var(--volt);font-weight:600;white-space:nowrap}
+.prod-card-body{padding:clamp(20px,2.6vw,30px);display:flex;flex-direction:column;min-width:0}
+.prod-card-desc{margin-top:12px;color:#b9bfba;font-size:.94rem;line-height:1.74;letter-spacing:-.012em}
+.prod-card .spec{margin-top:18px}
+.prod-card-foot{margin-top:auto;padding-top:16px}
+.prod-link{
+  display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 1px;
+  font-size:.86rem;font-weight:700;letter-spacing:-.01em;color:var(--volt);
+  border-bottom:1px solid rgba(215,255,62,.45);transition:border-color .2s,color .2s;
+}
+.prod-link .arr{font-family:var(--font-d);font-size:1.1rem;line-height:1}
+.prod-link:hover{color:#e6ff7c;border-color:var(--volt)}
+.compare + .compare{margin-top:clamp(34px,4.4vw,54px)}
+.spec-table.mini{min-width:780px}
+
+/* ---------- CEO portrait ---------- */
+.ceo-photo{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:2px;background:#000;min-width:0}
+.ceo-photo::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(243,245,239,.05);background:linear-gradient(180deg,rgba(6,7,8,0) 58%,rgba(6,7,8,.52) 100%)}
+.ceo-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 18%;filter:saturate(.95) contrast(1.02)}
+.ceo-photo figcaption{
+  position:absolute;left:0;right:0;bottom:0;z-index:1;padding:38px 16px 13px;
+  display:flex;justify-content:space-between;align-items:baseline;gap:10px;
+  font-family:var(--font-d);font-weight:600;font-size:.84rem;letter-spacing:.14em;color:#cfd4ce;
+  background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.7) 100%);
+}
+.ceo-photo figcaption b{color:var(--volt);font-weight:600}
+.ceo-text{display:flex;flex-direction:column;gap:clamp(20px,2.8vw,34px);min-width:0}
+
+/* ---------- reveal ---------- */
+html.js [data-reveal]{
+  opacity:0;transform:translateY(22px);
+  transition:opacity .85s var(--ease),transform .85s var(--ease);
+  transition-delay:var(--d,0s);
+}
+html.js [data-reveal].in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  html.js [data-reveal]{opacity:1;transform:none;transition:none}
+  .hero-scroll::before{animation:none}
+  .btn,.filter{transition:none}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="site-head" id="siteHead">
+  <div class="wrap head-in">
+    <a class="logo" href="#top" aria-label="RIONEX 처음으로">RIONEX<i>.</i></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#greeting">대표인사</a>
+      <a href="#products">제품</a>
+      <a href="#dealers">대리점</a>
+      <a href="#distributor">총판</a>
+    </nav>
+    <a class="head-cta" href="https://www.yjcmp.com" target="_blank" rel="noopener">총판 공식몰 <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero" aria-label="RIONEX 소개">
+    <img class="hero-img" src="hero.jpg" alt="흑요석 배경 위에 놓인 RIONEX SPECTER-X 4S·4X 카본 드라이버 샤프트" fetchpriority="high">
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="wrap hero-in">
+      <h1 class="hero-title">
+        <span class="hero-name">RIONEX</span>
+        <span class="hero-copy">정밀함이 거리를 만든다<span class="dot">.</span></span>
+      </h1>
+      <p class="hero-sub">프리미엄 드라이버 샤프트 SPECTER-X, 고효율 샤프트 MAGNUS. 데이터와 피드백으로 다듬은 국산 카본 골프 샤프트, RIONEX.</p>
+      <div class="hero-actions">
+        <a class="btn btn-volt" href="#products">라인업 보기</a>
+        <a class="btn btn-ghost" href="https://www.yjcmp.com" target="_blank" rel="noopener">총판 공식몰 <span class="arr" aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <a class="hero-scroll" href="#products" aria-label="판매제품으로 내려가기">SCROLL</a>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats" aria-label="RIONEX 주요 수치">
+    <div class="wrap stats-grid">
+      <div class="stat" data-reveal style="--d:.02s">
+        <p class="stat-num">02</p>
+        <p class="stat-label">샤프트 라인업 <em>SPECTER-X · MAGNUS</em></p>
+      </div>
+      <div class="stat" data-reveal style="--d:.08s">
+        <p class="stat-num">08</p>
+        <p class="stat-label">SPECTER-X 플렉스 <em>3A – 6S</em></p>
+      </div>
+      <div class="stat" data-reveal style="--d:.14s">
+        <p class="stat-num">06</p>
+        <p class="stat-label">MAGNUS 플렉스 <em>3A – 5S</em></p>
+      </div>
+      <div class="stat" data-reveal style="--d:.20s">
+        <p class="stat-num">93</p>
+        <p class="stat-label">전국 공식 대리점</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 01 CEO GREETING ============ -->
+  <section class="sec greeting" id="greeting" aria-labelledby="h-greeting">
+    <div class="wrap">
+      <header class="sec-head" data-reveal>
+        <span class="sec-num" aria-hidden="true">01</span>
+        <h2 id="h-greeting">대표인삿말</h2>
+        <p>스윙의 마지막 한 조각, 샤프트를 만드는 사람의 이야기.</p>
+      </header>
+
+      <div class="ceo-grid">
+        <figure class="ceo-photo" data-reveal>
+          <img src="ceo.jpg" alt="RIONEX 김승유 대표 프로필 사진" loading="lazy">
+          <figcaption><span>RIONEX</span><b>김승유 대표</b></figcaption>
+        </figure>
+
+        <div class="ceo-text">
+          <blockquote class="ceo-quote" data-reveal>
+            <p>“거리는<br>정밀함에서<br>시작됩니다<span class="dot">.</span>”</p>
+          </blockquote>
+
+          <div class="ceo-body" data-reveal style="--d:.12s">
+            <p class="lead">골프에서 비거리는 힘만으로 결정되지 않습니다. 임팩트의 순간, 샤프트가 얼마나 정확하게 휘고 얼마나 빠르게 제자리로 돌아오는지가 거리와 방향을 만듭니다.</p>
+            <p>RIONEX는 그 순간만을 연구해 왔습니다. 고탄성 카본의 적층 설계부터 플렉스별 CPM과 토크 관리까지, 보이지 않는 곳을 끝까지 다듬습니다. 화려한 수치보다 믿을 수 있는 정확함을 한 자루의 샤프트에 담았습니다.</p>
+            <p>스윙이 달라져도, 오늘의 바람이 달라져도, 결과는 늘 같은 쪽으로 향해야 합니다. RIONEX가 만드는 것은 샤프트가 아니라, 흔들리지 않는 거리입니다.</p>
+            <p class="ceo-sign">김승유 대표</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 02 PRODUCTS ============ -->
+  <section class="sec products" id="products" aria-labelledby="h-products">
+    <div class="wrap">
+      <header class="sec-head" data-reveal>
+        <span class="sec-num" aria-hidden="true">02</span>
+        <h2 id="h-products">판매제품</h2>
+        <p>프리미엄 드라이버 샤프트 SPECTER-X와 고효율 샤프트 MAGNUS. 두 라인업 모두 국내에서 설계하고 만듭니다.</p>
+      </header>
+
+      <div class="prod-grid">
+        <article class="prod-card" data-reveal>
+          <figure class="prod-card-media">
+            <img src="specter.jpg" alt="RIONEX SPECTER-X 드라이버 샤프트 8종 플렉스가 나란히 놓인 제품 사진" loading="lazy">
+            <figcaption><span>PREMIUM DRIVER SHAFT</span><b>SPECTER-X</b></figcaption>
+          </figure>
+          <div class="prod-card-body">
+            <div class="prod-top">
+              <span class="prod-tier">PREMIUM</span>
+              <h3 class="prod-name">RIONEX SPECTER-X</h3>
+            </div>
+            <p class="prod-line">Partner of your spec. 8중 카본 적층 기술로 완성한 최고급 드라이버 샤프트.</p>
+            <p class="prod-card-desc">도레이 최상급 카본 원단에 RIONEX만의 다중 접합 기술을 적용했습니다. 수천만 번의 스윙 데이터로 플렉스별 CPM과 토크를 설계해, 부드럽게 휘고 단단하게 돌아오는 임팩트를 만듭니다.</p>
+            <dl class="spec">
+              <div><dt>플렉스</dt><dd>8종</dd></div>
+              <div><dt>무게</dt><dd>38–61<em>g</em></dd></div>
+              <div><dt>토크</dt><dd>2.8–5.0<em>°</em></dd></div>
+              <div><dt>길이</dt><dd>45–46<em>in</em></dd></div>
+            </dl>
+            <div class="prod-card-foot">
+              <a class="prod-link" href="https://smartstore.naver.com/yjcmp/products/12543681088" target="_blank" rel="noopener">네이버 공식 스토어에서 보기 <span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod-card" data-reveal style="--d:.08s">
+          <figure class="prod-card-media">
+            <img src="magnus.jpg" alt="잔디 위에 나란히 놓인 RIONEX MAGNUS 드라이버 샤프트 제품 사진" loading="lazy">
+            <figcaption><span>HIGH-PERFORMANCE SHAFT</span><b>MAGNUS</b></figcaption>
+          </figure>
+          <div class="prod-card-body">
+            <div class="prod-top">
+              <span class="prod-tier">HIGH-PERFORMANCE</span>
+              <h3 class="prod-name">RIONEX MAGNUS</h3>
+            </div>
+            <p class="prod-line">비거리 · 방향성 · 일관성을 동시에 구현한 고효율 드라이버 샤프트.</p>
+            <p class="prod-card-desc">8축 카본과 다중 결합 기술(MJT)로 가볍게, 그러나 단단하게. 35g 초경량 여성용 3A(PINK)를 포함한 6종 플렉스가 빠른 헤드 스피드와 안정적인 복원력으로 라운드 후반까지 같은 스윙을 유지하도록 돕습니다.</p>
+            <dl class="spec">
+              <div><dt>플렉스</dt><dd>6종</dd></div>
+              <div><dt>무게</dt><dd>35–48<em>g</em></dd></div>
+              <div><dt>토크</dt><dd>5.5–7.5<em>°</em></dd></div>
+              <div><dt>길이</dt><dd>46<em>in</em></dd></div>
+            </dl>
+            <div class="prod-card-foot">
+              <a class="prod-link" href="https://smartstore.naver.com/yjcmp/products/13166332162" target="_blank" rel="noopener">네이버 공식 스토어에서 보기 <span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="compare" data-reveal>
+        <div class="compare-head">
+          <h3 class="compare-title">SPECTER-X 플렉스 스펙</h3>
+          <p class="compare-hint">
+            <span class="only-d">TIP 8.45 · 드라이버용 · 8 플렉스</span>
+            <span class="only-m">← 표를 좌우로 밀어 비교하세요</span>
+          </p>
+        </div>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="SPECTER-X 플렉스 스펙 표 (좌우로 스크롤)">
+          <table class="spec-table mini">
+            <thead>
+              <tr>
+                <th scope="col">플렉스</th>
+                <th scope="col">컬러</th>
+                <th scope="col">길이</th>
+                <th scope="col">무게</th>
+                <th scope="col">토크</th>
+                <th scope="col">킥포인트</th>
+                <th scope="col">C.P.M</th>
+                <th scope="col">Butt</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="model">3A</td>
+                <td>PINK</td>
+                <td class="num">45"</td>
+                <td>38 g</td>
+                <td class="num">5.0°</td>
+                <td>LOW</td>
+                <td class="num">185</td>
+                <td>14.7</td>
+              </tr>
+              <tr>
+                <td class="model">4S</td>
+                <td>GOLD</td>
+                <td class="num">46"</td>
+                <td>45 g</td>
+                <td class="num">3.7°</td>
+                <td>MID-LOW</td>
+                <td class="num">224</td>
+                <td>14.9</td>
+              </tr>
+              <tr>
+                <td class="model">4X</td>
+                <td>GOLD</td>
+                <td class="num">46"</td>
+                <td>48 g</td>
+                <td class="num">3.4°</td>
+                <td>MID-LOW</td>
+                <td class="num">235</td>
+                <td>15.0</td>
+              </tr>
+              <tr>
+                <td class="model">5R</td>
+                <td>BLUE</td>
+                <td class="num">46"</td>
+                <td>49 g</td>
+                <td class="num">3.8°</td>
+                <td>MIDDLE</td>
+                <td class="num">220</td>
+                <td>15.1</td>
+              </tr>
+              <tr>
+                <td class="model">5S</td>
+                <td>BLUE</td>
+                <td class="num">46"</td>
+                <td>51 g</td>
+                <td class="num">3.5°</td>
+                <td>MIDDLE</td>
+                <td class="num">228</td>
+                <td>15.2</td>
+              </tr>
+              <tr>
+                <td class="model">6R</td>
+                <td>RED</td>
+                <td class="num">46"</td>
+                <td>56 g</td>
+                <td class="num">3.7°</td>
+                <td>MID-HIGH</td>
+                <td class="num">230</td>
+                <td>15.3</td>
+              </tr>
+              <tr>
+                <td class="model">6S1</td>
+                <td>RED</td>
+                <td class="num">46"</td>
+                <td>58 g</td>
+                <td class="num">3.4°</td>
+                <td>HIGH</td>
+                <td class="num">240</td>
+                <td>15.4</td>
+              </tr>
+              <tr>
+                <td class="model">6S</td>
+                <td>BLACK</td>
+                <td class="num">46"</td>
+                <td>61 g</td>
+                <td class="num">2.8°</td>
+                <td>HIGH</td>
+                <td class="num">250</td>
+                <td>15.5</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="compare" data-reveal>
+        <div class="compare-head">
+          <h3 class="compare-title">MAGNUS 플렉스 스펙</h3>
+          <p class="compare-hint">
+            <span class="only-d">TIP 8.45 · PARALLEL 50 mm · 드라이버용 · 6 플렉스</span>
+            <span class="only-m">← 표를 좌우로 밀어 비교하세요</span>
+          </p>
+        </div>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="MAGNUS 플렉스 스펙 표 (좌우로 스크롤)">
+          <table class="spec-table mini">
+            <thead>
+              <tr>
+                <th scope="col">플렉스</th>
+                <th scope="col">길이</th>
+                <th scope="col">무게</th>
+                <th scope="col">토크</th>
+                <th scope="col">킥포인트</th>
+                <th scope="col">C.P.M</th>
+                <th scope="col">Butt</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="model">3A<span class="color-tag">PINK</span></td>
+                <td class="num">46"</td>
+                <td>35 g</td>
+                <td class="num">7.0°</td>
+                <td>MID-LOW</td>
+                <td class="num">230</td>
+                <td>8.45</td>
+              </tr>
+              <tr>
+                <td class="model">3S</td>
+                <td class="num">46"</td>
+                <td>38 g</td>
+                <td class="num">7.50°</td>
+                <td>MID-HIGH</td>
+                <td class="num">245</td>
+                <td>14.8</td>
+              </tr>
+              <tr>
+                <td class="model">3X</td>
+                <td class="num">46"</td>
+                <td>41 g</td>
+                <td class="num">6.00°</td>
+                <td>MID-HIGH</td>
+                <td class="num">260</td>
+                <td>15.0</td>
+              </tr>
+              <tr>
+                <td class="model">4S</td>
+                <td class="num">46"</td>
+                <td>43 g</td>
+                <td class="num">7.00°</td>
+                <td>MID-HIGH</td>
+                <td class="num">270</td>
+                <td>15.0</td>
+              </tr>
+              <tr>
+                <td class="model">4X</td>
+                <td class="num">46"</td>
+                <td>45 g</td>
+                <td class="num">6.50°</td>
+                <td>MID-HIGH</td>
+                <td class="num">275</td>
+                <td>15.1</td>
+              </tr>
+              <tr>
+                <td class="model">5S</td>
+                <td class="num">46"</td>
+                <td>48 g</td>
+                <td class="num">5.50°</td>
+                <td>MID-HIGH</td>
+                <td class="num">280</td>
+                <td>15.1</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p class="note">제품 스펙은 RIONEX 네이버 공식 스토어·총판 홈페이지(yjcmp.com)·RIONEX 공식 블로그 공개 정보 기준입니다. MAGNUS 3A는 공식 블로그(2026.07.16) 신제품 스펙 이미지 표기 그대로이며(컬러 PINK), 공식 이미지의 BUTT 8.45 표기는 다른 플렉스(14.8–15.1)와 달라 확인이 필요합니다.</p>
+    </div>
+  </section>
+
+  <!-- ============ 03 DEALERS ============ -->
+  <section class="sec dealers" id="dealers" aria-labelledby="h-dealers">
+    <div class="wrap">
+      <header class="sec-head" data-reveal>
+        <span class="sec-num" aria-hidden="true">03</span>
+        <h2 id="h-dealers">전국대리점소개</h2>
+        <p>서울부터 제주까지, 전국 93개 RIONEX 공식 취급점에서 나에게 맞는 샤프트를 직접 확인하세요.</p>
+      </header>
+
+      <div class="dealer-bar" data-reveal>
+        <div class="filters" role="group" aria-label="대리점 지역 선택">
+          <button class="filter" type="button" data-filter="all" data-label="전체" aria-pressed="true">전체 <small>93</small></button>
+          <button class="filter" type="button" data-filter="seoul" data-label="서울" aria-pressed="false">서울 <small>11</small></button>
+          <button class="filter" type="button" data-filter="gyeonggi" data-label="경기·인천" aria-pressed="false">경기·인천 <small>31</small></button>
+          <button class="filter" type="button" data-filter="chung" data-label="충청·세종" aria-pressed="false">충청·세종 <small>12</small></button>
+          <button class="filter" type="button" data-filter="gangwon" data-label="강원" aria-pressed="false">강원 <small>3</small></button>
+          <button class="filter" type="button" data-filter="honam" data-label="호남" aria-pressed="false">호남 <small>9</small></button>
+          <button class="filter" type="button" data-filter="gb" data-label="대구·경북" aria-pressed="false">대구·경북 <small>6</small></button>
+          <button class="filter" type="button" data-filter="gn" data-label="부산·울산·경남" aria-pressed="false">부산·울산·경남 <small>17</small></button>
+          <button class="filter" type="button" data-filter="jeju" data-label="제주" aria-pressed="false">제주 <small>4</small></button>
+        </div>
+        <p class="dealer-count" id="dealerCount" aria-live="polite">전체 <b>93</b>곳</p>
+      </div>
+
+      <ul class="dealer-grid" id="dealerGrid">
+        <li class="dealer" data-region="seoul">
+          <span class="dealer-no" aria-hidden="true">01</span>
+          <div>
+            <h3 class="dealer-name">이글골프피팅 청담점</h3>
+            <p class="dealer-meta">서울 강남구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="seoul">
+          <span class="dealer-no" aria-hidden="true">02</span>
+          <div>
+            <h3 class="dealer-name">골프플래닛피팅</h3>
+            <p class="dealer-meta">서울 강남구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="seoul">
+          <span class="dealer-no" aria-hidden="true">03</span>
+          <div>
+            <h3 class="dealer-name">프라이스골프 에스브릿지</h3>
+            <p class="dealer-meta">서울 강남구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="seoul">
+          <span class="dealer-no" aria-hidden="true">04</span>
+          <div>
+            <h3 class="dealer-name">TGF 골프피팅 서울센터</h3>
+            <p class="dealer-meta">서울 구로구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="seoul">
+          <span class="dealer-no" aria-hidden="true">05</span>
+          <div>
+            <h3 class="dealer-name">미소골프</h3>
+            <p class="dealer-meta">서울 금천구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="seoul">
+          <span class="dealer-no" aria-hidden="true">06</span>
+          <div>
+            <h3 class="dealer-name">수골프 송파점</h3>
+            <p class="dealer-meta">서울 송파구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="seoul">
+          <span class="dealer-no" aria-hidden="true">07</span>
+          <div>
+            <h3 class="dealer-name">이지골프피팅</h3>
+            <p class="dealer-meta">서울 서대문구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="seoul">
+          <span class="dealer-no" aria-hidden="true">08</span>
+          <div>
+            <h3 class="dealer-name">와이핏 골프피팅센터</h3>
+            <p class="dealer-meta">서울 서초구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="seoul">
+          <span class="dealer-no" aria-hidden="true">09</span>
+          <div>
+            <h3 class="dealer-name">서원골프피팅샵</h3>
+            <p class="dealer-meta">서울 성동구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="seoul">
+          <span class="dealer-no" aria-hidden="true">10</span>
+          <div>
+            <h3 class="dealer-name">와이비골프</h3>
+            <p class="dealer-meta">서울 영등포구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="seoul">
+          <span class="dealer-no" aria-hidden="true">11</span>
+          <div>
+            <h3 class="dealer-name">골프위드메이슨</h3>
+            <p class="dealer-meta">서울 영등포구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">12</span>
+          <div>
+            <h3 class="dealer-name">업그레이드 골프</h3>
+            <p class="dealer-meta">경기 고양시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">13</span>
+          <div>
+            <h3 class="dealer-name">준골프 일산본점</h3>
+            <p class="dealer-meta">경기 고양시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">14</span>
+          <div>
+            <h3 class="dealer-name">피터스클럽 파주점</h3>
+            <p class="dealer-meta">경기 고양시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">15</span>
+          <div>
+            <h3 class="dealer-name">골프최피팅센터</h3>
+            <p class="dealer-meta">경기 남양주시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">16</span>
+          <div>
+            <h3 class="dealer-name">메가골프피팅</h3>
+            <p class="dealer-meta">경기 남양주시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">17</span>
+          <div>
+            <h3 class="dealer-name">마니아골프피팅</h3>
+            <p class="dealer-meta">경기 남양주시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">18</span>
+          <div>
+            <h3 class="dealer-name">수골프 민속촌점</h3>
+            <p class="dealer-meta">경기 용인시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">19</span>
+          <div>
+            <h3 class="dealer-name">GCA 골프피팅센터</h3>
+            <p class="dealer-meta">경기 용인시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">20</span>
+          <div>
+            <h3 class="dealer-name">골프카키</h3>
+            <p class="dealer-meta">경기 용인시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">21</span>
+          <div>
+            <h3 class="dealer-name">퍼펙트커스텀골프피팅</h3>
+            <p class="dealer-meta">경기 안산시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">22</span>
+          <div>
+            <h3 class="dealer-name">한길골프피팅</h3>
+            <p class="dealer-meta">경기 안산시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">23</span>
+          <div>
+            <h3 class="dealer-name">GL골프피팅센터</h3>
+            <p class="dealer-meta">경기 의정부시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">24</span>
+          <div>
+            <h3 class="dealer-name">노블골프 피팅샵 의정부점</h3>
+            <p class="dealer-meta">경기 의정부시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">25</span>
+          <div>
+            <h3 class="dealer-name">마스터골프</h3>
+            <p class="dealer-meta">경기 수원시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">26</span>
+          <div>
+            <h3 class="dealer-name">피터스클럽 수원광교점</h3>
+            <p class="dealer-meta">경기 수원시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">27</span>
+          <div>
+            <h3 class="dealer-name">유로골프피팅</h3>
+            <p class="dealer-meta">경기 수원시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">28</span>
+          <div>
+            <h3 class="dealer-name">골프피팅 수원골프마켓</h3>
+            <p class="dealer-meta">경기 수원시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">29</span>
+          <div>
+            <h3 class="dealer-name">골프나라</h3>
+            <p class="dealer-meta">경기 오산시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">30</span>
+          <div>
+            <h3 class="dealer-name">골마켓 오산세교점</h3>
+            <p class="dealer-meta">경기 오산시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">31</span>
+          <div>
+            <h3 class="dealer-name">다옴골프피팅</h3>
+            <p class="dealer-meta">경기 하남시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">32</span>
+          <div>
+            <h3 class="dealer-name">이상준골프랩</h3>
+            <p class="dealer-meta">경기 하남시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">33</span>
+          <div>
+            <h3 class="dealer-name">고덕1번지골프피팅센터</h3>
+            <p class="dealer-meta">경기 평택시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">34</span>
+          <div>
+            <h3 class="dealer-name">찬스골프피팅</h3>
+            <p class="dealer-meta">경기 평택시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">35</span>
+          <div>
+            <h3 class="dealer-name">아미골프피팅</h3>
+            <p class="dealer-meta">경기 파주시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">36</span>
+          <div>
+            <h3 class="dealer-name">우성골프피팅스튜디오</h3>
+            <p class="dealer-meta">경기 화성시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">37</span>
+          <div>
+            <h3 class="dealer-name">고고골프</h3>
+            <p class="dealer-meta">경기 화성시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">38</span>
+          <div>
+            <h3 class="dealer-name">퍼펙트골프피팅</h3>
+            <p class="dealer-meta">경기 화성시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">39</span>
+          <div>
+            <h3 class="dealer-name">노블골프 피팅샵 서창점</h3>
+            <p class="dealer-meta">인천 남동구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">40</span>
+          <div>
+            <h3 class="dealer-name">골픽스피팅</h3>
+            <p class="dealer-meta">인천 연수구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">41</span>
+          <div>
+            <h3 class="dealer-name">에이틴골프피팅</h3>
+            <p class="dealer-meta">인천 부평구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gyeonggi">
+          <span class="dealer-no" aria-hidden="true">42</span>
+          <div>
+            <h3 class="dealer-name">정골프 피팅</h3>
+            <p class="dealer-meta">인천 서구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="chung">
+          <span class="dealer-no" aria-hidden="true">43</span>
+          <div>
+            <h3 class="dealer-name">스윙핏 골프피팅</h3>
+            <p class="dealer-meta">충북 청주시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="chung">
+          <span class="dealer-no" aria-hidden="true">44</span>
+          <div>
+            <h3 class="dealer-name">아라골프 청주오창점</h3>
+            <p class="dealer-meta">충북 청주시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="chung">
+          <span class="dealer-no" aria-hidden="true">45</span>
+          <div>
+            <h3 class="dealer-name">커스텀포즈 골프피팅센터</h3>
+            <p class="dealer-meta">충북 충주시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="chung">
+          <span class="dealer-no" aria-hidden="true">46</span>
+          <div>
+            <h3 class="dealer-name">대운골프</h3>
+            <p class="dealer-meta">대전 대덕구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="chung">
+          <span class="dealer-no" aria-hidden="true">47</span>
+          <div>
+            <h3 class="dealer-name">하늘골프피팅센터</h3>
+            <p class="dealer-meta">대전 대덕구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="chung">
+          <span class="dealer-no" aria-hidden="true">48</span>
+          <div>
+            <h3 class="dealer-name">잭펏 대전점</h3>
+            <p class="dealer-meta">대전 서구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="chung">
+          <span class="dealer-no" aria-hidden="true">49</span>
+          <div>
+            <h3 class="dealer-name">노은골프피팅</h3>
+            <p class="dealer-meta">대전 유성구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="chung">
+          <span class="dealer-no" aria-hidden="true">50</span>
+          <div>
+            <h3 class="dealer-name">동양골프백화점 세종점</h3>
+            <p class="dealer-meta">세종</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="chung">
+          <span class="dealer-no" aria-hidden="true">51</span>
+          <div>
+            <h3 class="dealer-name">SM 골프피팅</h3>
+            <p class="dealer-meta">세종</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="chung">
+          <span class="dealer-no" aria-hidden="true">52</span>
+          <div>
+            <h3 class="dealer-name">SG골프스크린 시곡점</h3>
+            <p class="dealer-meta">충남 당진시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="chung">
+          <span class="dealer-no" aria-hidden="true">53</span>
+          <div>
+            <h3 class="dealer-name">허니골프 서산점</h3>
+            <p class="dealer-meta">충남 서산시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="chung">
+          <span class="dealer-no" aria-hidden="true">54</span>
+          <div>
+            <h3 class="dealer-name">멀티골프</h3>
+            <p class="dealer-meta">충남 아산시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gangwon">
+          <span class="dealer-no" aria-hidden="true">55</span>
+          <div>
+            <h3 class="dealer-name">KGF 골프피팅</h3>
+            <p class="dealer-meta">강원 강릉시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gangwon">
+          <span class="dealer-no" aria-hidden="true">56</span>
+          <div>
+            <h3 class="dealer-name">골프정비소</h3>
+            <p class="dealer-meta">강원 삼척시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gangwon">
+          <span class="dealer-no" aria-hidden="true">57</span>
+          <div>
+            <h3 class="dealer-name">제이앤제이 골프피팅</h3>
+            <p class="dealer-meta">강원 춘천시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="honam">
+          <span class="dealer-no" aria-hidden="true">58</span>
+          <div>
+            <h3 class="dealer-name">에이스골프유재수피팅샵</h3>
+            <p class="dealer-meta">전북 익산시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="honam">
+          <span class="dealer-no" aria-hidden="true">59</span>
+          <div>
+            <h3 class="dealer-name">ND 골프피팅샵</h3>
+            <p class="dealer-meta">전북 전주시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="honam">
+          <span class="dealer-no" aria-hidden="true">60</span>
+          <div>
+            <h3 class="dealer-name">J&amp;J 골프피팅</h3>
+            <p class="dealer-meta">전북 전주시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="honam">
+          <span class="dealer-no" aria-hidden="true">61</span>
+          <div>
+            <h3 class="dealer-name">피팅존 광주GNF</h3>
+            <p class="dealer-meta">광주 서구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="honam">
+          <span class="dealer-no" aria-hidden="true">62</span>
+          <div>
+            <h3 class="dealer-name">TGF 골프피팅 광주 북구점</h3>
+            <p class="dealer-meta">광주 북구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="honam">
+          <span class="dealer-no" aria-hidden="true">63</span>
+          <div>
+            <h3 class="dealer-name">허니골프 금호점</h3>
+            <p class="dealer-meta">광주 서구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="honam">
+          <span class="dealer-no" aria-hidden="true">64</span>
+          <div>
+            <h3 class="dealer-name">골프존파크 100 상동 골프점</h3>
+            <p class="dealer-meta">전남 목포시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="honam">
+          <span class="dealer-no" aria-hidden="true">65</span>
+          <div>
+            <h3 class="dealer-name">아이라이크골프피팅센터</h3>
+            <p class="dealer-meta">전남 순천시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="honam">
+          <span class="dealer-no" aria-hidden="true">66</span>
+          <div>
+            <h3 class="dealer-name">투어밴골프피팅</h3>
+            <p class="dealer-meta">전남 무안군</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gb">
+          <span class="dealer-no" aria-hidden="true">67</span>
+          <div>
+            <h3 class="dealer-name">피터스클럽 신월성점</h3>
+            <p class="dealer-meta">대구 달서구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gb">
+          <span class="dealer-no" aria-hidden="true">68</span>
+          <div>
+            <h3 class="dealer-name">바이셀골프 북대구점</h3>
+            <p class="dealer-meta">대구 북구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gb">
+          <span class="dealer-no" aria-hidden="true">69</span>
+          <div>
+            <h3 class="dealer-name">식스골프피팅</h3>
+            <p class="dealer-meta">대구 수성구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gb">
+          <span class="dealer-no" aria-hidden="true">70</span>
+          <div>
+            <h3 class="dealer-name">TGF 골프피팅 중부센터</h3>
+            <p class="dealer-meta">대구 중구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gb">
+          <span class="dealer-no" aria-hidden="true">71</span>
+          <div>
+            <h3 class="dealer-name">골프병원 경주점</h3>
+            <p class="dealer-meta">경북 경주시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gb">
+          <span class="dealer-no" aria-hidden="true">72</span>
+          <div>
+            <h3 class="dealer-name">골프매니아 피팅센터</h3>
+            <p class="dealer-meta">경북 포항시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">73</span>
+          <div>
+            <h3 class="dealer-name">로드골프</h3>
+            <p class="dealer-meta">경남 김해시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">74</span>
+          <div>
+            <h3 class="dealer-name">신해용 골프피팅센터</h3>
+            <p class="dealer-meta">경남 김해시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">75</span>
+          <div>
+            <h3 class="dealer-name">헌즈골프피팅</h3>
+            <p class="dealer-meta">경남 김해시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">76</span>
+          <div>
+            <h3 class="dealer-name">골프채연구소</h3>
+            <p class="dealer-meta">경남 거제시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">77</span>
+          <div>
+            <h3 class="dealer-name">탑골프라운지</h3>
+            <p class="dealer-meta">경남 밀양시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">78</span>
+          <div>
+            <h3 class="dealer-name">KB 골프피팅 사천점</h3>
+            <p class="dealer-meta">경남 사천시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">79</span>
+          <div>
+            <h3 class="dealer-name">진주골프피팅센터</h3>
+            <p class="dealer-meta">경남 진주시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">80</span>
+          <div>
+            <h3 class="dealer-name">화천골프피팅샵</h3>
+            <p class="dealer-meta">경남 창원시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">81</span>
+          <div>
+            <h3 class="dealer-name">가야골프샵</h3>
+            <p class="dealer-meta">경남 창원시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">82</span>
+          <div>
+            <h3 class="dealer-name">바른골프피팅센터 본점</h3>
+            <p class="dealer-meta">경남 양산시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">83</span>
+          <div>
+            <h3 class="dealer-name">바른골프피팅센터 동래점</h3>
+            <p class="dealer-meta">부산 동래구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">84</span>
+          <div>
+            <h3 class="dealer-name">에스골프피팅센터</h3>
+            <p class="dealer-meta">부산 사상구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">85</span>
+          <div>
+            <h3 class="dealer-name">1989 골프피팅샵 부산점</h3>
+            <p class="dealer-meta">부산 강서구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">86</span>
+          <div>
+            <h3 class="dealer-name">엠씨골프&amp;피팅</h3>
+            <p class="dealer-meta">부산 해운대구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">87</span>
+          <div>
+            <h3 class="dealer-name">탑티어골프</h3>
+            <p class="dealer-meta">부산 부산진구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">88</span>
+          <div>
+            <h3 class="dealer-name">바른골프피팅 울산점</h3>
+            <p class="dealer-meta">울산 중구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="gn">
+          <span class="dealer-no" aria-hidden="true">89</span>
+          <div>
+            <h3 class="dealer-name">유니골프</h3>
+            <p class="dealer-meta">울산 남구</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="jeju">
+          <span class="dealer-no" aria-hidden="true">90</span>
+          <div>
+            <h3 class="dealer-name">프렌즈스크린 애월중점</h3>
+            <p class="dealer-meta">제주 제주시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="jeju">
+          <span class="dealer-no" aria-hidden="true">91</span>
+          <div>
+            <h3 class="dealer-name">제이앤제이 골프피팅 제주점</h3>
+            <p class="dealer-meta">제주 제주시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="jeju">
+          <span class="dealer-no" aria-hidden="true">92</span>
+          <div>
+            <h3 class="dealer-name">골프살롱</h3>
+            <p class="dealer-meta">제주 제주시</p>
+          </div>
+        </li>
+        <li class="dealer" data-region="jeju">
+          <span class="dealer-no" aria-hidden="true">93</span>
+          <div>
+            <h3 class="dealer-name">베네치아골프피팅 제주점</h3>
+            <p class="dealer-meta">제주 서귀포시</p>
+          </div>
+        </li>
+      </ul>
+
+      <p class="note">와이제이컴퍼니 공식 홈페이지(yjcmp.com) '전국 대리점' 등록 현황 기준 · 2026년 12월 현재. 매장별 상세 위치와 연락처는 총판 홈페이지에서 확인하실 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- ============ 04 DISTRIBUTOR ============ -->
+  <section class="dist" id="distributor" aria-labelledby="h-dist">
+    <div class="wrap">
+      <header class="sec-head" data-reveal>
+        <span class="sec-num" aria-hidden="true">04</span>
+        <h2 id="h-dist">총판도메인</h2>
+        <p>RIONEX 전 라인업의 정품 구매는 공식 총판 온라인 몰에서.</p>
+      </header>
+
+      <a class="dist-url" href="https://www.yjcmp.com" target="_blank" rel="noopener" aria-label="RIONEX 총판 공식몰 www.yjcmp.com 열기">www.yjcmp.com<span class="arr" aria-hidden="true">↗</span></a>
+
+      <div class="dist-foot" data-reveal>
+        <p>정품 라인업과 피팅 정보는<br>RIONEX 총판 공식몰과 네이버 공식 스토어, 공식 인스타그램에서 확인하세요.</p>
+        <div class="dist-actions">
+          <a class="btn btn-dark" href="https://www.yjcmp.com" target="_blank" rel="noopener">총판 공식몰 바로가기 <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn btn-dark" href="https://smartstore.naver.com/yjcmp" target="_blank" rel="noopener">네이버 공식 스토어 <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="dist-ig" href="https://www.instagram.com/rionexshaft" target="_blank" rel="noopener" aria-label="RIONEX 공식 인스타그램 @rionexshaft 열기">공식 인스타그램 <b>@rionexshaft</b><span class="arr" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="foot-brand" aria-hidden="true">RIONEX</p>
+    <div class="foot-row">
+      <p class="foot-tag">정밀함이 거리를 만든다<span style="color:var(--volt)">.</span></p>
+      <nav class="foot-nav" aria-label="바닥글 메뉴">
+        <a href="#greeting">대표인삿말</a>
+        <a href="#products">판매제품</a>
+        <a href="#dealers">전국대리점소개</a>
+        <a href="#distributor">총판도메인</a>
+      </nav>
+      <a class="foot-ig" href="https://www.instagram.com/rionexshaft" target="_blank" rel="noopener" aria-label="RIONEX 공식 인스타그램 @rionexshaft 열기">Instagram <b>@rionexshaft</b><span class="arr" aria-hidden="true">↗</span></a>
+      <p class="foot-copy">© 2026 RIONEX. ALL RIGHTS RESERVED.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* sticky header state */
+  var head = document.getElementById('siteHead');
+  function onScroll() {
+    if (!head) return;
+    head.classList.toggle('scrolled', (window.scrollY || window.pageYOffset || 0) > 24);
+  }
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  /* reveal on scroll */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
+  function revealAll() { revealEls.forEach(function (el) { el.classList.add('in'); }); }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -5% 0px' });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealAll();
+  }
+
+  /* dealer region filter */
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.filter'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.dealer'));
+  var countEl = document.getElementById('dealerCount');
+
+  function applyFilter(btn) {
+    var filter = btn.getAttribute('data-filter');
+    var label = btn.getAttribute('data-label') || '전체';
+    var shown = 0;
+    buttons.forEach(function (b) {
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+    items.forEach(function (item) {
+      var match = filter === 'all' || item.getAttribute('data-region') === filter;
+      if (match) { item.removeAttribute('hidden'); shown++; }
+      else { item.setAttribute('hidden', ''); }
+    });
+    if (countEl) {
+      countEl.textContent = '';
+      countEl.appendChild(document.createTextNode(label + ' '));
+      var b = document.createElement('b');
+      b.textContent = String(shown);
+      countEl.appendChild(b);
+      countEl.appendChild(document.createTextNode('곳'));
+    }
+  }
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () { applyFilter(btn); });
+  });
+})();
+</script>
+</body>
+</html>
