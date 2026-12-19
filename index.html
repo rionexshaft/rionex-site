@@ -18,6 +18,8 @@
   gtag('config', 'G-TJK8126TQ4');
 </script>
 <link rel="canonical" href="https://rionex.kr/">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RIONEX">
 <meta property="og:locale" content="ko_KR">
@@ -143,6 +145,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400&display=swap">
 <link rel="preload" as="image" href="hero.jpg">
+<link rel="preload" as="image" href="rionex-logo.png">
 <script>document.documentElement.classList.add('js');</script>
 <style>
 /* ==========================================================================
@@ -221,10 +224,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 }
 .head-in{height:var(--head-h);display:flex;align-items:center;gap:18px}
 .logo{
-  font-family:var(--font-d);font-weight:800;font-size:1.7rem;letter-spacing:.09em;line-height:1;
-  display:inline-flex;align-items:baseline;flex:none;padding-block:10px;
+  display:inline-flex;align-items:center;flex:none;padding-block:11px;
 }
-.logo i{font-style:normal;color:var(--volt);margin-left:-.04em}
+.logo img{height:clamp(17px,4.4vw,22px);width:auto}
 .nav{
   display:flex;gap:clamp(12px,2.4vw,30px);margin-left:auto;
   min-width:0;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;
@@ -243,7 +245,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .head-cta{display:none}
 @media (max-width:359px){
   .head-in{gap:10px}
-  .logo{font-size:1.45rem}
+  .logo img{height:15px}
   .nav{gap:8px}
   .nav a{font-size:.8rem}
 }
@@ -290,11 +292,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   padding-bottom:clamp(40px,8vh,88px);
 }
 .hero-title{display:flex;flex-direction:column;gap:clamp(8px,1.5vw,20px)}
-.hero-name{
-  font-family:var(--font-d);font-weight:800;
-  font-size:clamp(5.6rem,25vw,16.5rem);
-  line-height:.8;letter-spacing:.015em;margin-left:-.03em;
-}
+.hero-logo{width:min(100%,860px);height:auto}
 .hero-copy{
   font-size:clamp(1.6rem,4.8vw,3.5rem);font-weight:800;line-height:1.16;letter-spacing:-.035em;
 }
@@ -553,12 +551,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   background:var(--bg);
   padding:clamp(44px,6vw,72px) 0 calc(clamp(26px,4vw,38px) + env(safe-area-inset-bottom));
 }
-.foot-brand{
-  font-family:var(--font-d);font-weight:800;font-size:clamp(3.3rem,15vw,10.5rem);line-height:.8;letter-spacing:.02em;
-  color:transparent;-webkit-text-stroke:1px rgba(243,245,239,.34);
-  user-select:none;padding-left:.02em;margin-left:-.02em;
-  overflow:hidden;white-space:nowrap;
-}
+.foot-brand{width:min(100%,620px);opacity:.94}
+.foot-brand img{width:100%;height:auto}
 .foot-row{
   margin-top:clamp(26px,4vw,44px);padding-top:22px;border-top:1px solid var(--line);
   display:flex;flex-direction:column;gap:16px;
@@ -645,7 +639,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
 
 <header class="site-head" id="siteHead">
   <div class="wrap head-in">
-    <a class="logo" href="#top" aria-label="RIONEX 처음으로">RIONEX<i>.</i></a>
+    <a class="logo" href="#top" aria-label="RIONEX 처음으로"><img src="rionex-logo.png" alt="RIONEX" width="2224" height="391"></a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#greeting">대표인사</a>
       <a href="#products">제품</a>
@@ -664,7 +658,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
     <div class="hero-shade" aria-hidden="true"></div>
     <div class="wrap hero-in">
       <h1 class="hero-title">
-        <span class="hero-name">RIONEX</span>
+        <img class="hero-logo" src="rionex-logo.png" alt="RIONEX" width="2224" height="391" fetchpriority="high">
         <span class="hero-copy">정밀함이 거리를 만든다<span class="dot">.</span></span>
       </h1>
       <p class="hero-sub">프리미엄 드라이버 샤프트 SPECTER-X, 고효율 샤프트 MAGNUS. 데이터와 피드백으로 다듬은 국산 카본 골프 샤프트, RIONEX.</p>
@@ -1688,7 +1682,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
 
 <footer class="site-foot">
   <div class="wrap">
-    <p class="foot-brand" aria-hidden="true">RIONEX</p>
+    <p class="foot-brand" aria-hidden="true"><img src="rionex-logo.png" alt="" width="2224" height="391" loading="lazy"></p>
     <div class="foot-row">
       <p class="foot-tag">정밀함이 거리를 만든다<span style="color:var(--volt)">.</span></p>
       <nav class="foot-nav" aria-label="바닥글 메뉴">
