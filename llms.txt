@@ -1,8 +1,8 @@
 # RIONEX (리오넥스)
 
-> RIONEX는 정밀한 토크·CPM 설계를 기반으로 하는 국산 카본 골프 샤프트 브랜드입니다. 프리미엄 드라이버 샤프트 SPECTER-X(8플렉스)와 고효율 드라이버 샤프트 MAGNUS(6플렉스, 35g 초경량 3A 포함)를 국내에서 설계하고, 전국 93개 공식 대리점을 통해 시타와 맞춤 피팅을 제공합니다.
+> RIONEX는 정밀한 토크·CPM 설계를 기반으로 하는 국산 카본 골프 샤프트 브랜드입니다. 프리미엄 드라이버 샤프트 SPECTER-X(8플렉스)와 고효율 드라이버 샤프트 MAGNUS(6플렉스, 35g 초경량 3A 포함)를 국내에서 설계하고, 신제품 드라이버 샤프트 MAGNUS M-FUSION(7플렉스, 출시 준비중)을 준비하고 있습니다. 전국 93개 공식 대리점을 통해 시타와 맞춤 피팅을 제공합니다.
 >
-> RIONEX is a Korean carbon golf shaft brand built on precise torque and CPM engineering. Its driver shaft lineups are SPECTER-X (8 flexes) and MAGNUS (6 flexes, including the 35 g ultralight 3A), with trial and custom fitting available at 93 official dealers across Korea.
+> RIONEX is a Korean carbon golf shaft brand built on precise torque and CPM engineering. Its driver shaft lineups are SPECTER-X (8 flexes) and MAGNUS (6 flexes, including the 35 g ultralight 3A), with a new driver shaft MAGNUS M-FUSION (7 flexes) coming soon, and trial and custom fitting available at 93 official dealers across Korea.
 
 ## 핵심 정보 | Key Facts
 
@@ -10,7 +10,7 @@
 - 대표 / CEO: 김승유 (김승유 대표)
 - 슬로건 / Tagline: "정밀함이 거리를 만든다." — Precision creates distance.
 - 강점 / Strengths: 고탄성 카본 적층 설계와 플렉스별 CPM·토크 관리로 부드럽게 휘고 단단하게 돌아오는 임팩트를 만듭니다. | High-modulus carbon layup with flex-by-flex CPM and torque engineering for a smooth load and firm return.
-- 라인업 / Lineup: SPECTER-X (8 flexes: 3A–6S) · MAGNUS (6 flexes: 3A–5S)
+- 라인업 / Lineup: SPECTER-X (8 flexes: 3A–6S) · MAGNUS (6 flexes: 3A–5S) · MAGNUS M-FUSION (7 flexes: 30A · 30S · 30X · 40S · 40X · 50S · 50X, 출시 준비중 / coming soon)
 - 유통 / Distribution: 전국 93개 공식 대리점에서 시타·맞춤 피팅 가능 | Trial and custom fitting at 93 official dealers nationwide
 - 공식 홈페이지 / Official website: https://rionex.kr/
 
@@ -75,6 +75,15 @@ A high-performance driver shaft combining distance, direction and consistency. 8
 
 *MAGNUS 3A BUTT 8.45는 RIONEX 공식 블로그(2026-07-16) 신제품 스펙 이미지 표기 그대로이며, 다른 플렉스(14.8–15.1)와 달라 확인이 필요한 값입니다. / The MAGNUS 3A butt value is as printed in RIONEX's official spec image and differs from other flexes; pending confirmation.
 
+### RIONEX MAGNUS M-FUSION — 신제품 드라이버 샤프트 (출시 준비중 / Coming Soon)
+
+출시 준비중인 신제품 드라이버 샤프트. 7종 플렉스(30A · 30S · 30X · 40S · 40X · 50S · 50X)로 구성되며, 플렉스별 컬러 더블 링과 실버 기하학 패턴이 적용됩니다. 상세 스펙과 출시 일정은 출시 시 공개됩니다.
+
+A new driver shaft coming soon. Available in 7 flexes (30A, 30S, 30X, 40S, 40X, 50S, 50X) with color-coded double rings and a silver geometric pattern. Detailed specs and release schedule will be announced at launch.
+
+- 플렉스 / Flexes: 7종 — 30A, 30S, 30X, 40S, 40X, 50S, 50X
+- 상태 / Status: 출시 준비중 / Coming soon (상세 스펙·가격·구매 링크 미공개)
+
 ## 대리점 | Official Dealers
 
 전국 93개 RIONEX 공식 취급점에서 시타와 맞춤 피팅이 가능합니다. (와이제이컴퍼니 공식 홈페이지 '전국 대리점' 등록 현황, 2026년 12월 기준)
@@ -86,7 +95,7 @@ A high-performance driver shaft combining distance, direction and consistency. 8
 ## 자주 묻는 질문 | FAQ
 
 ### 리오넥스(RIONEX) 샤프트의 특징과 장점은 무엇인가요?
-RIONEX는 국산 카본 골프 샤프트 브랜드로, 고탄성 카본 적층 설계와 플렉스별 CPM·토크 관리가 핵심 강점입니다. 임팩트 순간 샤프트가 정확하게 휘고 빠르게 제자리로 돌아오도록 설계해 거리와 방향성을 함께 다듬습니다. 프리미엄 드라이버 샤프트 SPECTER-X(8플렉스)와 고효율 드라이버 샤프트 MAGNUS(6플렉스, 35g 초경량 3A 포함)를 선보이며, 전국 93개 공식 대리점에서 시타와 맞춤 피팅이 가능합니다.
+RIONEX는 국산 카본 골프 샤프트 브랜드로, 고탄성 카본 적층 설계와 플렉스별 CPM·토크 관리가 핵심 강점입니다. 임팩트 순간 샤프트가 정확하게 휘고 빠르게 제자리로 돌아오도록 설계해 거리와 방향성을 함께 다듬습니다. 프리미엄 드라이버 샤프트 SPECTER-X(8플렉스)와 고효율 드라이버 샤프트 MAGNUS(6플렉스, 35g 초경량 3A 포함)를 선보이며, 신제품 드라이버 샤프트 MAGNUS M-FUSION(7플렉스)이 출시를 준비 중입니다. 전국 93개 공식 대리점에서 시타와 맞춤 피팅이 가능합니다.
 
 ### 스펙터X(SPECTER-X)와 매그너스(MAGNUS)의 차이는 무엇인가요?
 SPECTER-X는 8중 카본 적층 기술을 적용한 프리미엄 드라이버 샤프트로, 3A–6S 8가지 플렉스, 무게 38–61 g, 토크 2.8–5.0°, 길이 45–46 in으로 구성됩니다. MAGNUS는 8축 카본과 다중 결합 기술(MJT)을 적용한 고효율 드라이버 샤프트로, 35g 초경량 3A(PINK)를 포함한 3A–5S 6가지 플렉스, 무게 35–48 g, 토크 5.5–7.5°, 길이 46 in이 특징입니다.
